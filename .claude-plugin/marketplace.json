@@ -1,0 +1,14 @@
+{
+  "name": "archtech-digital",
+  "owner": { "name": "Felipe Brunelli de Andrade" },
+  "metadata": { "description": "Skill de arquitetura técnica de soluções digitais" },
+  "plugins": [
+    {
+      "name": "archtech-digital",
+      "description": "Transforma um blueprint funcional em arquitetura técnica, com diagramas de sequência e catálogo de contratos.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
